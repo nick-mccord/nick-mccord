@@ -2,14 +2,12 @@
 
 Senior Solutions Architect at AWS — edge services: CloudFront, WAF, Shield. Chicago.
 
-Most of what I build is small, local-first, and solves a problem I actually had.
-
 ## Projects
 
 | | |
 |---|---|
-| **L Map** | Live CTA "L" train positions across Chicago. 15-second polling against the CTA Train Tracker, API key in the Keychain, no server component at all. `Swift · SwiftUI + MapKit` |
-| **PAI** | Personal AI infrastructure — a scheduler, an observability plane, and a set of agents that keep my own systems honest. `TypeScript · Bun` |
+| **[amazon-cloudfront-pixel-tracking](https://github.com/aws-samples/amazon-cloudfront-pixel-tracking)** | First-party, tag-free web analytics collected at the edge. Companion code to the two-part AWS post on pixel tracking. `AWS CDK · CloudFront · Kinesis` |
+| **[cloudfront-chargeback-logging](https://github.com/aws-samples/cloudfront-chargeback-logging)** | Granular per-tenant cost attribution for a single CloudFront distribution — the "what does this customer actually cost us?" problem for multi-tenant SaaS. `AWS CDK · Athena` |
 | **Home automation** | Home Assistant on Proxmox running the house: energy, climate, air quality, access. Local-first, so it keeps working when the internet doesn't. `Home Assistant · MQTT` |
 | **Personal site** | Astro static build on a private S3 bucket behind CloudFront, infrastructure as CDK. No trackers, no cookie banner, no web fonts. `Astro · TypeScript · AWS CDK` |
 
