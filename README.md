@@ -35,13 +35,27 @@ A live-coding session on treating bots and humans differently without giving up 
 
 ## Writing
 
-On the AWS **Networking & Content Delivery** blog:
+### [Building a Resilient Inference Engine is Essential for GenAI Workloads](https://builder.aws.com/content/3DgcVkGOGQWumJouGwVKKdP9yyW/building-a-resilient-inference-engine-is-essential-for-genai-workloads)
+
+`AWS Builder Center` · Aug 2026 · with Ryan Sachs and Alex Moening
+
+Why traditional retry patterns fail against Amazon Bedrock under load, and what a resilient inference path looks like instead.
+
+### AWS Networking & Content Delivery blog
 
 | | |
 |---|---|
 | **[Granular cost analysis for multi-tenant CloudFront distributions](https://aws.amazon.com/blogs/networking-and-content-delivery/implementing-granular-cost-analysis-for-multi-tenant-cloudfront-distributions/)** <br> Deriving true per-tenant edge cost for SaaS running many tenants behind shared distributions. | May 2025 |
 | **[Tracking pixel driven web analytics with Amazon CloudFront: Part 2](https://aws.amazon.com/blogs/networking-and-content-delivery/tracking-pixel-driven-web-analytics-with-aws-edge-services-part-2/)** <br> The CloudFront-native build, for teams already running it as their CDN. | Nov 2023 |
 | **[Tracking Pixel driven web analytics with AWS Edge Services: Part 1](https://aws.amazon.com/blogs/networking-and-content-delivery/tracking-pixel-driven-web-analytics-with-aws-edge-services-part-1/)** <br> First-party analytics collection at the edge, without a third-party tag. | Jul 2023 |
+
+---
+
+## Credentials
+
+**[AWS Certified Solutions Architect – Professional](https://www.credly.com/users/nicholas-mccord.dea8dc95/badges)** · **AWS Certified AI Practitioner** · **AWS Certified Cloud Practitioner**
+
+**AWS TFC Legends** — recognition for top contributors across AWS Technical Field Communities.
 
 ---
 
