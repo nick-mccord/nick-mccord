@@ -1,6 +1,6 @@
 # Nick McCord
 
-Senior Solutions Architect at AWS, specializing in **edge services** — CloudFront, WAF, Shield, Lambda@Edge, Route 53. I work with startups on edge architecture, security, and delivery performance. Based in Chicago.
+Senior Startup Solutions Architect at AWS, specializing in **edge services** and thousands of start ups over the last four years. 
 
 Before AWS: software engineering, SRE/DevOps, and data engineering, mostly in financial services. MSMIT, University of Virginia.
 
