@@ -11,10 +11,8 @@ Senior Startup Solutions Architect working with thousands of startups at AWS sin
 | **[cloudfront-chargeback-logging](https://github.com/aws-samples/cloudfront-chargeback-logging)** | Splits the cost of one shared CloudFront distribution by origin or behavior, so multi-tenant SaaS teams can answer "what does this customer actually cost us?" Logs are queried in Athena and charted in QuickSight. `AWS CDK · CloudFront · Athena` | [AWS Networking & Content Delivery blog](https://aws.amazon.com/blogs/networking-and-content-delivery/implementing-granular-cost-analysis-for-multi-tenant-cloudfront-distributions/) | Sep 2024 |
 | **[amazon-cloudfront-pixel-tracking](https://github.com/aws-samples/amazon-cloudfront-pixel-tracking)** | First-party, tag-free web analytics collected at the edge. A 1x1 pixel request is captured by CloudFront real-time logs and streamed through Kinesis to S3 for analysis. `AWS CDK · CloudFront · Kinesis` | [Part 1](https://aws.amazon.com/blogs/networking-and-content-delivery/tracking-pixel-driven-web-analytics-with-aws-edge-services-part-1/) · [Part 2](https://aws.amazon.com/blogs/networking-and-content-delivery/tracking-pixel-driven-web-analytics-with-aws-edge-services-part-2/) | Sep 2023 |
 
-## Elsewhere
+**Personal site:** [nickmccord.com](https://nickmccord.com)
 
-Published work, talks, and credentials live on my site.
-
-[nickmccord.com](https://nickmccord.com) · [LinkedIn](https://www.linkedin.com/in/npmccord)
+**Social:** [LinkedIn](https://www.linkedin.com/in/npmccord)
 
 <sub>Views here are my own.</sub>
