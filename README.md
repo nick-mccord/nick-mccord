@@ -1,20 +1,20 @@
 # Nick McCord
 
-Senior Solutions Architect at AWS — edge services: CloudFront, WAF, Shield. Chicago.
+Senior Startup Solutions Architect working with thousands of startups at AWS since 2022. Additional specialization, as part of the Edge Services Technical Field Community (TFC), in AWS WAF, CloudFront, Shield Advanced, and Global Accelerator.
 
-## Projects
+## Work
 
-| | |
-|---|---|
-| **[amazon-cloudfront-pixel-tracking](https://github.com/aws-samples/amazon-cloudfront-pixel-tracking)** | First-party, tag-free web analytics collected at the edge. Companion code to the two-part AWS post on pixel tracking. `AWS CDK · CloudFront · Kinesis` |
-| **[cloudfront-chargeback-logging](https://github.com/aws-samples/cloudfront-chargeback-logging)** | Granular per-tenant cost attribution for a single CloudFront distribution — the "what does this customer actually cost us?" problem for multi-tenant SaaS. `AWS CDK · Athena` |
-| **Home automation** | Home Assistant on Proxmox running the house: energy, climate, air quality, access. Local-first, so it keeps working when the internet doesn't. `Home Assistant · MQTT` |
-| **Personal site** | Astro static build on a private S3 bucket behind CloudFront, infrastructure as CDK. No trackers, no cookie banner, no web fonts. `Astro · TypeScript · AWS CDK` |
+| Project | What it is | Write-up | Published |
+|---|---|---|---|
+| **[sample-traffic-shaping-for-amazon-bedrock](https://github.com/aws-samples/sample-traffic-shaping-for-amazon-bedrock)** | A distributed rate limiter that puts one admission gate in front of Amazon Bedrock. Bursts past a model's quota wait in a FIFO queue and drain at the model's RPM/TPM pace, so async GenAI workloads get steady backpressure instead of retry storms. `Step Functions · Lambda · DynamoDB · SQS` | [AWS Builder Center, Part 2](https://builder.aws.com/content/3DgcVkGOGQWumJouGwVKKdP9yyW/building-a-resilient-inference-engine-is-essential-for-genai-workloads) | Aug 2026 |
+| **[Web Almanac 2025: CDN chapter](https://almanac.httparchive.org/en/2025/cdn)** | Co-author and analyst on the CDN chapter of HTTP Archive's annual State of the Web report, which measures how content delivery networks serve the web. | [DOI 10.5281/zenodo.18258991](https://doi.org/10.5281/zenodo.18258991) | Jan 2026 |
+| **[cloudfront-chargeback-logging](https://github.com/aws-samples/cloudfront-chargeback-logging)** | Splits the cost of one shared CloudFront distribution by origin or behavior, so multi-tenant SaaS teams can answer "what does this customer actually cost us?" Logs are queried in Athena and charted in QuickSight. `AWS CDK · CloudFront · Athena` | [AWS Networking & Content Delivery blog](https://aws.amazon.com/blogs/networking-and-content-delivery/implementing-granular-cost-analysis-for-multi-tenant-cloudfront-distributions/) | Sep 2024 |
+| **[amazon-cloudfront-pixel-tracking](https://github.com/aws-samples/amazon-cloudfront-pixel-tracking)** | First-party, tag-free web analytics collected at the edge. A 1x1 pixel request is captured by CloudFront real-time logs and streamed through Kinesis to S3 for analysis. `AWS CDK · CloudFront · Kinesis` | [Part 1](https://aws.amazon.com/blogs/networking-and-content-delivery/tracking-pixel-driven-web-analytics-with-aws-edge-services-part-1/) · [Part 2](https://aws.amazon.com/blogs/networking-and-content-delivery/tracking-pixel-driven-web-analytics-with-aws-edge-services-part-2/) | Sep 2023 |
 
 ## Elsewhere
 
-Published work, talks, and credentials live on my site — including a [colophon](https://nickmccord.com/colophon) that measures the request your browser made to load it.
+Published work, talks, and credentials live on my site.
 
-[nickmccord.com](https://nickmccord.com) · [LinkedIn](https://www.linkedin.com/in/npmccord) · [Web Almanac 2025 contributor](https://almanac.httparchive.org/en/2025/contributors#nick-mccord)
+[nickmccord.com](https://nickmccord.com) · [LinkedIn](https://www.linkedin.com/in/npmccord)
 
 <sub>Views here are my own.</sub>
